@@ -164,7 +164,10 @@ Based on the *OpenStage / OpenScape Desk Phone IP Provisioning Service — Devel
 
 ## License
 
-This project is intended to be released under the MIT License. See [LICENSE](LICENSE) for the license terms once the license file is added to the repository. Third-party dependencies (`cryptography` and `pyftpdlib`) retain their respective licenses.
+This project is licensed under the MIT License.
+See [LICENSE](LICENSE) for details.
+
+Third-party dependencies retain their respective licenses.
 
 ## Acknowledgements
 
