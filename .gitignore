@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TLS certificates and private keys
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+
+# Local ringtone files
+*.wav
