@@ -177,7 +177,7 @@ def contact(args):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--bind', default='192.168.1.62', help='IPv4 address of Windows PC')
+    p.add_argument('--bind', required=True, help='Local IPv4 address of the provisioning server')
     p.add_argument('--phone', required=True, help='Actual IPv4 address of your single test phone')
     p.add_argument('--port', type=int, default=18443)
     p.add_argument('--ftp-port', type=int, default=21)
