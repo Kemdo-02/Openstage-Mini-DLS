@@ -115,7 +115,7 @@ When finished, enter `q` to stop Mini-DLS and restore the original DLS settings 
 | Argument | Description |
 | --- | --- |
 | `--phone IP` | Required: target phone's IPv4 address |
-| `--bind IP` | Local PC's IPv4 address (v0.1 default: `192.168.1.62`; specify yours explicitly) |
+| `--bind IP` | Required: local IPv4 address of the provisioning server |
 | `--port PORT` | HTTPS provisioning port (default: `18443`) |
 | `--ftp-port PORT` | FTP control port (default: `21`) |
 | `--wav PATH` | Source WAV file (default: `custom.wav`) |
